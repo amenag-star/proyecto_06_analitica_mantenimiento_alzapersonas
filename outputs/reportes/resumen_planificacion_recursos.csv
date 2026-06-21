@@ -1,0 +1,4 @@
+dimension,resultado
+Abastecimiento de repuestos,Se identificaron 135 repuestos anonimizados con alta prioridad de abastecimiento según demanda estimada.
+Programación de mantenciones,"Se identificaron 883 combinaciones cliente-equipo con mantención vencida, inmediata o próxima a 30 días."
+Repuestos críticos,El análisis Pareto permite priorizar repuestos que concentran una parte relevante del consumo histórico.

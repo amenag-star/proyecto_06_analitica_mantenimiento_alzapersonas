@@ -1,0 +1,8 @@
+pregunta,respuesta
+¿Cuántas órdenes de trabajo se generaron por periodo?,"Se identificó una evolución mensual de órdenes de trabajo. El mes con mayor cantidad de OT fue 2004-10, con 95 órdenes registradas."
+¿Qué clientes concentran mayor cantidad de servicios?,"El cliente anonimizado con mayor cantidad de servicios fue Cliente_013, con 50 órdenes de trabajo. Esto permite identificar clientes con mayor recurrencia operacional."
+¿Qué tipos de mantención aparecen con mayor frecuencia?,"El tipo de mantención más frecuente fue 0.0, con 1761 registros. Esto ayuda a distinguir la carga preventiva, correctiva u operacional del servicio."
+¿Qué repuestos se utilizan más?,"El repuesto con mayor presencia fue Repuesto_040, con una cantidad total de 16568. Para publicación, los repuestos fueron anonimizados para proteger información operacional."
+¿Qué equipos o modelos concentran mayor recurrencia operacional?,"El equipo anonimizado con mayor recurrencia fue Equipo_052, con 202 órdenes de trabajo. Esto permite priorizar análisis técnico y seguimiento de equipos recurrentes."
+¿Existen patrones que permitan apoyar la programación de mantenciones?,"Se identificaron 117 clientes anonimizados con al menos 3 órdenes de trabajo, lo que permite estimar recurrencia y explorar una programación tentativa de mantenciones."
+¿Se pueden identificar repuestos críticos o recurrentes?,"Sí. Mediante análisis Pareto se identificaron 5 repuestos anonimizados dentro del grupo crítico inicial. Estos repuestos pueden considerarse candidatos para control de stock, revisión de criticidad y planificación de abastecimiento."

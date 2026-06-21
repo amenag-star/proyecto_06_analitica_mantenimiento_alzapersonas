@@ -1,0 +1,633 @@
+repuesto_anonimo,consumo_historico,meses_con_consumo,promedio_ultimos_3_meses,promedio_ultimos_6_meses,demanda_estimada_proximo_mes,stock_sugerido_base,prioridad_abastecimiento
+Repuesto_040,16568.0,36,475.0,481.0,476.8,596.0,Alta prioridad de abastecimiento
+Repuesto_002,9588.0,33,468.0,392.25,445.28,557.0,Alta prioridad de abastecimiento
+Repuesto_001,7683.0,31,420.0,356.25,400.88,502.0,Alta prioridad de abastecimiento
+Repuesto_008,2762.0,16,115.0,135.0,121.0,152.0,Alta prioridad de abastecimiento
+Repuesto_006,233.0,4,83.0,83.0,83.0,104.0,Alta prioridad de abastecimiento
+Repuesto_038,667.0,33,76.0,38.0,64.6,81.0,Alta prioridad de abastecimiento
+Repuesto_009,352.0,5,60.0,60.0,60.0,75.0,Alta prioridad de abastecimiento
+Repuesto_609,178.0,2,38.0,89.0,53.3,67.0,Alta prioridad de abastecimiento
+Repuesto_620,90.0,2,50.0,45.0,48.5,61.0,Alta prioridad de abastecimiento
+Repuesto_036,631.0,38,42.0,17.0,34.5,44.0,Alta prioridad de abastecimiento
+Repuesto_004,1227.0,14,0.0,90.0,27.0,34.0,Alta prioridad de abastecimiento
+Repuesto_034,491.0,34,30.0,14.25,25.28,32.0,Alta prioridad de abastecimiento
+Repuesto_494,108.0,7,24.0,16.0,21.6,27.0,Alta prioridad de abastecimiento
+Repuesto_150,203.0,30,19.0,12.5,17.05,22.0,Alta prioridad de abastecimiento
+Repuesto_613,55.0,1,0.0,55.0,16.5,21.0,Alta prioridad de abastecimiento
+Repuesto_393,29.0,2,17.0,14.5,16.25,21.0,Alta prioridad de abastecimiento
+Repuesto_275,40.0,7,19.0,9.25,16.08,21.0,Alta prioridad de abastecimiento
+Repuesto_074,88.0,24,17.0,11.0,15.2,19.0,Alta prioridad de abastecimiento
+Repuesto_414,307.0,12,11.0,19.25,13.47,17.0,Alta prioridad de abastecimiento
+Repuesto_063,143.0,27,14.0,9.5,12.65,16.0,Alta prioridad de abastecimiento
+Repuesto_592,38.0,4,13.0,9.5,11.95,15.0,Alta prioridad de abastecimiento
+Repuesto_088,148.0,19,10.0,12.0,10.6,14.0,Alta prioridad de abastecimiento
+Repuesto_007,1423.0,11,1.0,30.5,9.85,13.0,Alta prioridad de abastecimiento
+Repuesto_089,67.0,16,10.0,4.333333333333333,8.3,11.0,Alta prioridad de abastecimiento
+Repuesto_035,475.0,37,9.0,6.0,8.1,11.0,Alta prioridad de abastecimiento
+Repuesto_092,116.0,25,7.0,9.5,7.75,10.0,Alta prioridad de abastecimiento
+Repuesto_608,24.0,1,0.0,24.0,7.2,9.0,Alta prioridad de abastecimiento
+Repuesto_137,10.0,4,7.0,7.0,7.0,9.0,Alta prioridad de abastecimiento
+Repuesto_631,7.0,1,7.0,7.0,7.0,9.0,Alta prioridad de abastecimiento
+Repuesto_081,79.0,25,6.0,6.5,6.15,8.0,Alta prioridad de abastecimiento
+Repuesto_108,36.0,15,7.0,4.0,6.1,8.0,Alta prioridad de abastecimiento
+Repuesto_211,35.0,3,6.0,6.0,6.0,8.0,Alta prioridad de abastecimiento
+Repuesto_021,102.0,30,6.0,5.2,5.76,8.0,Alta prioridad de abastecimiento
+Repuesto_076,131.0,30,6.0,4.5,5.55,7.0,Alta prioridad de abastecimiento
+Repuesto_099,46.0,15,6.0,3.5,5.25,7.0,Alta prioridad de abastecimiento
+Repuesto_042,17.0,4,4.5,4.5,4.5,6.0,Alta prioridad de abastecimiento
+Repuesto_010,71.0,28,5.0,3.0,4.4,6.0,Alta prioridad de abastecimiento
+Repuesto_153,18.0,10,5.0,3.0,4.4,6.0,Alta prioridad de abastecimiento
+Repuesto_341,28.0,6,4.0,4.0,4.0,5.0,Alta prioridad de abastecimiento
+Repuesto_047,64.0,21,4.0,4.0,4.0,5.0,Alta prioridad de abastecimiento
+Repuesto_490,6.0,2,4.0,4.0,4.0,5.0,Alta prioridad de abastecimiento
+Repuesto_331,80.0,17,3.0,6.0,3.9,5.0,Alta prioridad de abastecimiento
+Repuesto_093,83.0,24,4.0,3.25,3.78,5.0,Alta prioridad de abastecimiento
+Repuesto_593,10.0,1,0.0,10.0,3.0,4.0,Alta prioridad de abastecimiento
+Repuesto_016,31.0,18,3.0,3.0,3.0,4.0,Alta prioridad de abastecimiento
+Repuesto_630,3.0,1,3.0,3.0,3.0,4.0,Alta prioridad de abastecimiento
+Repuesto_389,5.0,2,3.0,3.0,3.0,4.0,Alta prioridad de abastecimiento
+Repuesto_066,25.0,12,3.0,2.0,2.7,4.0,Alta prioridad de abastecimiento
+Repuesto_452,11.0,3,0.0,9.0,2.7,4.0,Alta prioridad de abastecimiento
+Repuesto_052,28.0,19,3.0,1.75,2.62,4.0,Alta prioridad de abastecimiento
+Repuesto_124,10.0,3,0.0,8.0,2.4,3.0,Alta prioridad de abastecimiento
+Repuesto_607,8.0,1,0.0,8.0,2.4,3.0,Alta prioridad de abastecimiento
+Repuesto_023,98.0,23,1.0,5.25,2.28,3.0,Alta prioridad de abastecimiento
+Repuesto_044,13.0,5,1.0,4.5,2.05,3.0,Alta prioridad de abastecimiento
+Repuesto_325,4.0,2,2.0,2.0,2.0,3.0,Alta prioridad de abastecimiento
+Repuesto_295,5.0,4,2.0,2.0,2.0,3.0,Alta prioridad de abastecimiento
+Repuesto_182,25.0,14,2.0,2.0,2.0,3.0,Alta prioridad de abastecimiento
+Repuesto_628,2.0,1,2.0,2.0,2.0,3.0,Alta prioridad de abastecimiento
+Repuesto_094,3.0,2,2.0,2.0,2.0,3.0,Alta prioridad de abastecimiento
+Repuesto_030,64.0,26,2.0,1.75,1.92,3.0,Alta prioridad de abastecimiento
+Repuesto_039,12.0,11,2.0,1.5,1.85,3.0,Alta prioridad de abastecimiento
+Repuesto_185,10.0,7,2.0,1.5,1.85,3.0,Alta prioridad de abastecimiento
+Repuesto_260,7.0,6,2.0,1.5,1.85,3.0,Alta prioridad de abastecimiento
+Repuesto_046,28.0,15,2.0,1.5,1.85,3.0,Alta prioridad de abastecimiento
+Repuesto_140,14.0,11,2.0,1.3333333333333333,1.8,3.0,Alta prioridad de abastecimiento
+Repuesto_589,6.0,1,0.0,6.0,1.8,3.0,Alta prioridad de abastecimiento
+Repuesto_105,18.0,6,0.0,6.0,1.8,3.0,Alta prioridad de abastecimiento
+Repuesto_031,32.0,21,2.0,1.3333333333333333,1.8,3.0,Alta prioridad de abastecimiento
+Repuesto_345,19.0,6,0.0,5.0,1.5,2.0,Alta prioridad de abastecimiento
+Repuesto_621,5.0,1,0.0,5.0,1.5,2.0,Alta prioridad de abastecimiento
+Repuesto_270,33.0,15,1.0,2.5,1.45,2.0,Alta prioridad de abastecimiento
+Repuesto_291,12.0,3,0.0,4.0,1.2,2.0,Alta prioridad de abastecimiento
+Repuesto_526,6.0,2,0.0,4.0,1.2,2.0,Alta prioridad de abastecimiento
+Repuesto_012,7.0,5,1.0,1.5,1.15,2.0,Alta prioridad de abastecimiento
+Repuesto_251,41.0,15,1.0,1.5,1.15,2.0,Alta prioridad de abastecimiento
+Repuesto_265,16.0,8,1.0,1.5,1.15,2.0,Alta prioridad de abastecimiento
+Repuesto_032,49.0,30,1.0,1.5,1.15,2.0,Alta prioridad de abastecimiento
+Repuesto_299,5.0,4,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_612,2.0,2,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_109,9.0,7,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_118,3.0,3,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_565,3.0,3,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_547,2.0,2,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_128,1.0,1,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_572,2.0,2,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_504,3.0,3,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_503,4.0,4,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_489,3.0,3,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_448,2.0,2,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_629,1.0,1,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_415,8.0,6,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_167,7.0,4,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_406,5.0,5,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_391,4.0,4,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_379,9.0,6,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_343,2.0,2,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_196,6.0,6,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_558,3.0,3,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_229,8.0,4,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_241,2.0,2,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_627,1.0,1,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_321,3.0,3,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_323,3.0,2,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_632,1.0,1,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_096,9.0,2,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_048,3.0,3,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_014,6.0,6,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_020,4.0,3,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_097,7.0,5,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_050,9.0,7,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_055,6.0,3,1.0,1.0,1.0,2.0,Alta prioridad de abastecimiento
+Repuesto_439,14.0,5,0.0,3.0,0.9,2.0,Alta prioridad de abastecimiento
+Repuesto_495,22.0,5,0.0,3.0,0.9,2.0,Alta prioridad de abastecimiento
+Repuesto_416,3.0,1,0.0,3.0,0.9,2.0,Alta prioridad de abastecimiento
+Repuesto_597,2.0,1,0.0,2.0,0.6,1.0,Alta prioridad de abastecimiento
+Repuesto_132,5.0,4,0.0,2.0,0.6,1.0,Alta prioridad de abastecimiento
+Repuesto_582,2.0,1,0.0,2.0,0.6,1.0,Alta prioridad de abastecimiento
+Repuesto_520,3.0,2,0.0,2.0,0.6,1.0,Alta prioridad de abastecimiento
+Repuesto_145,10.0,8,0.0,2.0,0.6,1.0,Alta prioridad de abastecimiento
+Repuesto_098,20.0,9,0.0,2.0,0.6,1.0,Alta prioridad de abastecimiento
+Repuesto_590,2.0,1,0.0,2.0,0.6,1.0,Alta prioridad de abastecimiento
+Repuesto_591,2.0,1,0.0,2.0,0.6,1.0,Alta prioridad de abastecimiento
+Repuesto_599,2.0,1,0.0,2.0,0.6,1.0,Alta prioridad de abastecimiento
+Repuesto_433,4.0,3,0.0,2.0,0.6,1.0,Alta prioridad de abastecimiento
+Repuesto_598,2.0,1,0.0,2.0,0.6,1.0,Alta prioridad de abastecimiento
+Repuesto_155,10.0,9,0.0,2.0,0.6,1.0,Alta prioridad de abastecimiento
+Repuesto_576,4.0,2,0.0,2.0,0.6,1.0,Alta prioridad de abastecimiento
+Repuesto_594,2.0,1,0.0,2.0,0.6,1.0,Alta prioridad de abastecimiento
+Repuesto_037,22.0,10,0.0,2.0,0.6,1.0,Alta prioridad de abastecimiento
+Repuesto_424,5.0,4,0.0,2.0,0.6,1.0,Alta prioridad de abastecimiento
+Repuesto_566,4.0,2,0.0,2.0,0.6,1.0,Alta prioridad de abastecimiento
+Repuesto_557,3.0,2,0.0,2.0,0.6,1.0,Alta prioridad de abastecimiento
+Repuesto_061,22.0,13,0.0,2.0,0.6,1.0,Alta prioridad de abastecimiento
+Repuesto_509,3.0,2,0.0,2.0,0.6,1.0,Alta prioridad de abastecimiento
+Repuesto_508,5.0,4,0.0,2.0,0.6,1.0,Alta prioridad de abastecimiento
+Repuesto_298,5.0,4,0.0,1.5,0.45,1.0,Prioridad media
+Repuesto_332,2.0,2,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_249,5.0,5,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_342,2.0,2,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_025,2.0,2,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_160,5.0,5,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_246,4.0,4,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_556,2.0,2,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_327,10.0,4,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_586,1.0,1,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_538,1.0,1,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_465,2.0,2,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_585,1.0,1,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_367,1.0,1,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_205,4.0,4,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_029,17.0,8,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_431,1.0,1,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_516,1.0,1,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_237,10.0,4,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_595,1.0,1,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_261,6.0,6,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_368,2.0,2,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_596,1.0,1,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_622,1.0,1,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_154,5.0,4,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_617,1.0,1,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_618,1.0,1,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_619,1.0,1,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_485,12.0,5,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_015,5.0,5,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_120,2.0,2,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_101,10.0,7,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_615,1.0,1,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_117,4.0,4,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_623,1.0,1,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_624,1.0,1,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_625,1.0,1,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_626,1.0,1,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_445,2.0,2,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_107,12.0,6,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_616,1.0,1,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_126,7.0,5,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_604,1.0,1,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_606,1.0,1,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_151,7.0,4,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_600,2.0,2,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_148,6.0,5,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_601,1.0,1,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_602,1.0,1,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_603,1.0,1,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_614,1.0,1,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_605,1.0,1,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_513,2.0,2,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_610,1.0,1,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_611,1.0,1,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_486,4.0,3,0.0,1.0,0.3,1.0,Prioridad media
+Repuesto_447,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_451,8.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_446,5.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_053,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_450,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_444,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_443,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_051,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_453,4.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_449,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_104,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_454,80.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_455,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_476,5.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_475,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_474,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_473,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_472,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_471,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_470,5.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_469,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_468,8.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_441,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_467,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_466,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_464,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_463,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_462,8.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_461,8.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_460,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_459,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_458,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_457,22.0,3,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_456,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_442,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_054,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_440,4.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_396,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_056,5.0,5,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_405,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_404,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_403,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_402,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_401,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_400,19.0,6,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_399,6.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_398,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_397,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_395,7.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_408,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_394,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_057,5.0,5,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_392,90.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_058,4.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_390,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_059,12.0,3,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_388,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_387,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_386,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_385,4.0,4,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_407,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_409,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_438,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_425,38.3,5,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_437,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_436,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_435,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_434,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_432,20.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_430,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_429,4.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_428,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_427,3.0,3,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_426,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_423,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_410,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_422,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_421,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_420,8.0,5,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_419,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_418,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_417,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_478,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_413,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_412,4.0,3,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_411,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_477,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_512,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_479,6.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_555,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_569,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_568,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_567,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_564,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_563,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_562,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_561,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_560,3.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_559,12.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_033,19.0,13,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_554,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_571,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_553,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_552,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_551,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_550,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_549,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_548,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_546,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_545,3.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_544,4.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_543,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_570,4.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_028,18.0,7,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_480,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_027,14.0,8,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_003,0.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_005,308.0,10,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_011,4.0,4,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_013,6.0,5,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_017,4.0,3,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_018,3.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_019,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_022,111.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_024,49.0,13,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_026,80.0,21,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_588,80.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_573,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_587,4.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_584,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_583,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_581,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_580,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_579,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_578,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_577,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_575,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_574,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_542,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_541,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_540,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_497,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_507,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_506,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_505,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_043,9.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_045,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_502,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_501,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_500,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_499,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_498,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_496,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_539,3.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_493,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_492,3.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_491,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_049,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_488,0.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_487,3.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_484,24.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_483,10.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_482,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_481,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_510,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_511,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_383,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_514,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_537,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_536,8.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_535,9.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_534,3.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_533,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_532,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_531,3.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_530,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_529,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_528,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_527,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_041,86.0,17,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_525,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_524,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_523,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_522,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_521,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_519,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_518,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_517,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_515,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_384,5.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_369,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_382,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_199,3.0,3,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_213,24.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_212,3.0,3,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_084,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_210,4.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_209,3.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_208,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_207,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_206,3.0,3,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_204,4.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_203,0.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_202,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_201,6.0,4,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_200,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_198,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_183,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_197,25.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_085,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_195,4.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_194,7.0,4,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_193,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_192,4.0,4,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_191,23.0,11,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_190,5.0,3,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_189,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_188,12.0,5,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_187,5.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_186,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_086,3.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_214,4.0,4,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_215,3.0,3,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_216,3.0,3,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_217,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_245,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_244,4.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_243,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_242,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_082,6.0,6,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_240,5.0,4,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_239,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_238,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_236,3.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_235,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_234,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_233,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_232,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_231,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_230,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_083,8.0,4,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_228,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_227,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_226,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_225,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_224,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_223,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_222,4.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_221,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_220,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_219,8.0,3,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_218,10.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_184,4.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_087,25.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_381,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_125,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_143,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_142,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_141,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_139,10.0,9,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_138,3.0,4,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_136,17.0,7,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_135,4.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_134,4.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_133,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_131,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_130,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_129,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_127,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_100,20.0,11,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_181,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_123,8.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_122,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_121,3.0,3,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_119,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_116,325.0,6,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_115,3.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_114,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_113,5.0,5,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_112,12.0,6,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_111,28.0,12,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_110,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_102,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_103,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_144,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_146,52.0,17,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_147,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_149,52.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_180,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_179,7.0,6,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_178,9.0,6,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_177,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_176,3.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_175,8.0,7,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_174,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_173,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_172,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_171,10.0,6,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_170,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_169,9.0,4,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_168,19.0,8,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_090,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_166,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_165,10.0,4,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_164,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_163,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_162,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_161,7.0,6,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_159,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_158,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_157,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_156,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_091,4.0,3,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_152,3.0,3,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_095,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_247,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_248,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_250,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_065,3.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_347,6.0,3,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_346,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_344,3.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_062,4.0,4,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_064,5.0,3,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_340,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_339,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_338,4.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_337,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_336,6.0,5,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_335,4.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_334,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_333,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_330,3.0,3,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_080,11.0,5,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_329,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_328,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_326,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_067,91.0,16,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_324,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_068,3.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_322,30.0,4,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_069,7.0,5,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_320,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_319,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_318,6.0,4,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_070,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_316,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_348,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_349,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_350,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_351,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_380,3.0,3,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_060,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_378,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_377,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_376,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_375,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_374,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_373,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_372,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_371,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_370,4.0,4,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_106,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_366,4.0,3,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_365,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_364,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_363,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_362,3.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_361,4.0,3,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_360,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_359,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_358,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_357,3.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_356,9.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_355,3.0,3,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_354,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_353,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_352,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_315,4.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_314,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_313,3.0,3,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_281,6.0,5,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_279,5.0,5,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_278,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_277,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_276,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_075,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_274,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_273,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_272,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_271,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_077,7.0,5,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_269,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_268,5.0,3,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_267,31.0,8,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_266,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_078,3.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_264,4.0,4,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_263,3.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_262,3.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_079,3.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_259,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_258,7.0,3,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_257,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_256,6.0,3,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_255,7.0,3,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_254,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_253,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_252,90.0,6,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_280,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_282,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_312,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_283,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_311,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_310,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_309,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_308,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_307,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_306,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_305,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_304,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_303,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_302,2.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_301,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_300,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_071,70.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_297,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_296,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_072,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_294,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_293,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_292,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_073,4.0,3,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_290,4.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_289,3.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_288,5.0,2,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_287,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_286,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_285,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_284,2.0,1,0.0,0.0,0.0,0.0,Prioridad media
+Repuesto_317,1.0,1,0.0,0.0,0.0,0.0,Prioridad media
